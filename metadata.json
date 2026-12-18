@@ -1,0 +1,6 @@
+{
+  "name": "USHA Football",
+  "description": "Ultra-realistic 3D football simulation with dynamic cameras, squad building, tournaments, weather physics, and online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

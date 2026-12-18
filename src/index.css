@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --usha-bg: #060609;
+    --usha-surface: #0e0c16;
+    --usha-surface-2: #161224;
+    --usha-purple: #8b5cf6;
+    --usha-purple-vivid: #7c3aed;
+    --usha-purple-glow: #a855f7;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #060609;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: "Barlow Condensed", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar for squad/tournament lists */
+.usha-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.usha-scroll::-webkit-scrollbar-track {
+  background: rgba(14, 12, 22, 0.6);
+}
+
+.usha-scroll::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.35);
+  border-radius: 3px;
+}
+
+.usha-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.65);
+}
